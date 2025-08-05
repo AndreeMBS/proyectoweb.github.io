@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tienda | EL CLOSET SAC</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      color: #333;
+    }
+    html, body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  }
+  main {
+  flex: 1;
+  }
+
+
+    header {
+      background-color: #EF98AA;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #EF98AA;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #FFD1DC;
+    }
+
+    /* TÍTULO */
+    .titulo {
+      text-align: center;
+      padding: 30px 0;
+      color: #a94c6d;
+      font-size: 1.8em;
+    }
+
+    /* PRODUCTOS */
+   .galeria-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas fijas */
+  gap: 20px;
+  padding: 0 40px 30px;
+}
+
+@media (max-width: 900px) {
+  .galeria-productos {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en pantallas medianas */
+  }
+}
+
+@media (max-width: 600px) {
+  .galeria-productos {
+    grid-template-columns: 1fr; /* 1 columna en móviles */
+  }
+}
+
+
+    .producto {
+  border: 2px solid #EF98AA;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(239, 152, 170, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.producto:hover {
+  transform: scale(1.02);
+}
+
+    .producto img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+    .producto p {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #EF98AA;
+  font-size: 1rem;
+}
+
+    /* BOTÓN MOSTRAR MÁS */
+    .mostrar-mas {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .mostrar-mas button {
+      background-color: #000;
+      color: white;
+      padding: 10px 30px;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #c0caa3;
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .footer-logo {
+      flex: 1;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    .footer-nav {
+      flex: 1;
+      text-align: center;
+    }
+
+    .footer-nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-social {
+      flex: 1;
+      text-align: right;
+    }
+
+    .footer-social span {
+      margin-left: 10px;
+      font-size: 20px;
+    }
+
+    @media (max-width: 768px) {
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-logo, .footer-nav, .footer-social {
+        margin: 5px 0;
+      }
+    }
+    .hidden {
+  display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Menú -->
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="mision-vision.html">Misión/Visión</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="#">Anexo</a>
+      <a href="#">Servicio al Cliente</a>
+    </nav>
+  </header>
+
+  <!-- Título -->
+  <section class="titulo">
+    <h1>Tienda</h1>
+  </section>
+
+<main>
+  <section class="galeria-productos">
+    <div class="producto"><img src="estilo.jpeg" alt="Producto 1"><p>GTQ269.00</p></div>
+    <div class="producto"><img src="imagen1.jpeg" alt="Producto 2"><p>GTQ399.00</p></div>
+    <div class="producto"><img src="imagen2.jpeg" alt="Producto 3"><p>GTQ219.00</p></div>
+    <div class="producto"><img src="imagen3.jpeg" alt="Producto 4"><p>GTQ119.00</p></div>
+    <div class="producto"><img src="imagen4.jpeg" alt="Producto 5"><p>GTQ399.00</p></div>
+    <div class="producto"><img src="imagen5.jpeg" alt="Producto 6"><p>GTQ399.00</p></div>
+    <div class="producto hidden"><img src="remplazo.jpeg" alt="Producto 7"><p>GTQ299.00</p></div>
+    <div class="producto hidden"><img src="cambio.jpeg" alt="Producto 8"><p>GTQ249.00</p></div>
+    <div class="producto hidden"><img src="imagen8.jpeg" alt="Producto 9"><p>GTQ349.00</p></div>
+    <div class="producto hidden"><img src="imagen9.jpeg" alt="Producto 7"><p>GTQ299.00</p></div>
+    <div class="producto hidden"><img src="imagen10.jpeg" alt="Producto 8"><p>GTQ249.00</p></div>
+    <div class="producto hidden"><img src="imagen11.jpeg" alt="Producto 9"><p>GTQ349.00</p></div>
+    <div class="producto hidden"><img src="imagen12.jpeg" alt="Producto 7"><p>GTQ299.00</p></div>
+    <div class="producto hidden"><img src="imagen13.jpeg" alt="Producto 8"><p>GTQ249.00</p></div>
+    <div class="producto hidden"><img src="imagen14.jpeg" alt="Producto 9"><p>GTQ349.00</p></div>
+
+  </section>
+
+  <div class="mostrar-mas">
+    <button>MOSTRAR MÁS</button>
+  </div>
+  </main>
+
+
+  <footer>
+    <div class="footer-logo">El Closet Sac</div>
+    <div class="footer-nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Service</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-social">
+      <span>🌐</span>
+      <span>📸</span>
+      <span>👍</span>
+    </div>
+  </footer>
+<script>
+  document.querySelector('.mostrar-mas button').addEventListener('click', function () {
+    const productosOcultos = document.querySelectorAll('.producto.hidden');
+    productosOcultos.forEach(producto => producto.classList.remove('hidden'));
+    this.style.display = 'none'; // Oculta el botón después de mostrar
+  });
+</script>
+
+</body>
+</html>

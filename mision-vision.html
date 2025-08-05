@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Misión y Visión | El Closet Sac</title>
+  <style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffffff);
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: #EF98AA;
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    color: #FFD1DC;
+  }
+
+  main {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 4px double #EF98AA;
+    box-shadow: 0 8px 20px rgba(239, 152, 170, 0.2);
+  }
+
+  h1 {
+    text-align: center;
+    color: #EF98AA;
+  }
+
+  .bloque {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .bloque h2 {
+    min-width: 100px;
+    margin: 0;
+    color: #EF98AA;
+  }
+
+  .bloque p {
+    margin: 0;
+    text-align: justify;
+    line-height: 1.6;
+  }
+  footer {
+      background-color: #c0caa3;
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .footer-logo {
+      flex: 1;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    .footer-nav {
+      flex: 1;
+      text-align: center;
+    }
+
+    .footer-nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-social {
+      flex: 1;
+      text-align: right;
+    }
+
+    .footer-social span {
+      margin-left: 10px;
+      font-size: 20px;
+    }
+  .valores-section {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.valores-section h2,
+h2 {
+  border-bottom: 2px solid #EF98AA;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.icon-grid {
+  display: flex;
+  justify-content: center;
+}
+
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+  gap: 30px;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.valores-grid img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.valores-grid img:hover {
+  transform: scale(1.05); /* Efecto sutil al pasar el mouse */
+}
+
+@media screen and (max-width: 600px) {
+  .valores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  main {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="mision-vision.html">Misión/Visión</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="#">Anexo</a>
+      <a href="#">Servicio al Cliente</a>
+    </nav>
+  </header>
+
+  <main>
+  <h1>Misión y Visión</h1>
+
+  <div class="bloque">
+    <h2>Misión</h2>
+    <p>
+      Nuestra misión es ofrecer ropa de alta calidad y diseño único que permita a nuestros clientes
+      expresar su estilo personal con confianza y comodidad. Nos comprometemos a brindar una
+      experiencia de compra accesible, inclusiva y auténtica, con un enfoque en la sostenibilidad
+      y el respeto por el medio ambiente. Cada prenda que ofrecemos busca no solo vestir,
+      sino también inspirar a quienes eligen nuestra marca a sentirse bien consigo mismos.
+    </p>
+  </div>
+
+  <div class="bloque">
+    <h2>Visión</h2>
+    <p>
+      Nuestra visión es convertirnos en una tienda de ropa líder en Sacatepéquez, siendo reconocidos
+      por la propuesta de moda moderna, accesible e inclusiva.
+      Aspiramos a ser una marca que evoluciona constantemente, anticipándose a las tendencias
+      y respondiendo a las necesidades cambiantes de nuestros clientes. A través de la innovación,
+      el compromiso con la sostenibilidad y un servicio excepcional, buscamos establecer relaciones
+      duraderas y ser la opción preferida para quienes buscan calidad, estilo y responsabilidad.
+    </p>
+  </div>
+  <div class="valores-section">
+  <h2>Valores</h2>
+  <div class="icon-grid">
+  <div class="valores-grid">
+    <img src="calidad.jpg.jpeg" alt="Medalla">
+    <img src="confianza.jpg.jpeg" alt="Persona">
+    <img src="respeto.jpg.jpeg" alt="Apretón de manos">
+    <img src="amabilidad.jpg.jpeg" alt="Corazón en mano">
+    </div>
+  </div>
+</div>
+
+</main>
+
+  footer>
+    <div class="footer-logo">El Closet Sac</div>
+    <div class="footer-nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Service</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-social">
+      <span>🌐</span>
+      <span>📸</span>
+      <span>👍</span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El Closet Sac</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #FFFFFF;
+      color: #333;
+    }
+
+    header {
+      background-color: #EF98AA;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #EF98AA;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #FFD1DC;
+    }
+
+    /* HERO - encabezado con logo y texto centrado */
+    .hero {
+      background-color: #EF98AA;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero img {
+      width: 150px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: white;
+      font-size: 1rem;
+    }
+
+    /* Texto de bienvenida en tarjeta */
+    .welcome {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #fff;
+      border: 5px double #EF98AA;
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(239, 152, 170, 0.3);
+    }
+
+    /* Sección Historia */
+    .history {
+      background-color: #FADADD;
+      padding: 40px 20px;
+    }
+
+    .history h2 {
+      text-align: center;
+      color: #EF98AA;
+      margin-bottom: 20px;
+    }
+
+    .history-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .history-text {
+      flex: 1;
+      min-width: 280px;
+      text-align: justify;
+    }
+
+    .history-box {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      flex: 0 0 250px;
+    }
+
+    .history-box p {
+      font-weight: bold;
+      color: #EF98AA;
+      margin-bottom: 10px;
+    }
+
+    .history-box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* Presentación */
+    .presentation {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .presentation h2 {
+      color: #EF98AA;
+      margin-bottom: 20px;
+    }
+
+    .presentation img {
+      width: 200px;
+      margin: 15px;
+      border-radius: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #c0caa3;
+      color: white;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .footer-logo {
+      flex: 1;
+      text-align: left;
+      font-weight: bold;
+    }
+
+    .footer-nav {
+      flex: 1;
+      text-align: center;
+    }
+
+    .footer-nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-social {
+      flex: 1;
+      text-align: right;
+    }
+
+    .footer-social span {
+      margin-left: 10px;
+      font-size: 20px;
+    }
+
+    @media (max-width: 768px) {
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+      .footer-logo, .footer-nav, .footer-social {
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="mision-vision.html">Misión/Visión</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="#">Anexo</a>
+      <a href="#">Servicio al Cliente</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="logo.jpg" alt="El Closet Sac Logo">
+      <h1>EL CLOSET SAC</h1>
+      <p>Clothing Store</p>
+    </section>
+
+    <section class="welcome">
+      <p>Bienvenidos al Manual de Marca de “EL CLOSET SAC”, una guía fundamental para mantener la coherencia y autenticidad de
+        nuestra marca en cada aspecto de nuestra tienda. Este manual está diseñado para garantizar que nuestra comunicación,
+        tanto visual como verbal, esté alineada con los valores y la estética que nos definen. En EL CLOSET SAC, nos enfocamos en ofrecer una experiencia única de compra que refleja nuestro compromiso con
+        la confianza, calidad, estilo, comodidad y accesibilidad. </p>
+    </section>
+
+    <section class="history">
+      <h2>Historia</h2>
+      <div class="history-content">
+        <div class="history-text">
+          <p>La Marca de El Closet Sac se ha enfocado en la venta de prendas de ropa, ubicada en San Lucas Sacatepéquez, desde el año 2007,
+            gracias a la idea de crear un emprendimiento para generar ingresos de forma consciente, brindándole a las personas ropa de calidad 
+            a un precio accesible, creando así confianza y seguridad en los clientes. Con los años, el emprendimiento se ha ido innovando,
+            ofreciendo consigo no solo ropa, sino que también accesorios útiles y de alta calidad. Actualmente, ofrecen sus productos en
+            redes sociales, en Instagram y Facebook. Cada temporada trae consigo nuevas prendas, ofrece prendas para cualquier tipo de ocasión 
+            y también con precios variados. La calidad de los productos se ha ido mejorando en cuanto a la búsqueda de
+            proveedores especializados en el medio.</p>
+        </div>
+        <div class="history-box">
+          <p>Creación del logo</p>
+          <img src="perchero.jpg" alt="Creación del logo">
+          <p>Visítandonos desde 2007</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="presentation">
+      <h2>Presentación</h2>
+      <img src="producto.jpg" alt="Producto 1">
+      <img src="moda.jpg" alt="Producto 2">
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">El Closet Sac</div>
+    <div class="footer-nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Service</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-social">
+      <span>🌐</span>
+      <span>📸</span>
+      <span>👍</span>
+    </div>
+  </footer>
+
+</body>
+</html>
